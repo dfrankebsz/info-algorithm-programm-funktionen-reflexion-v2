@@ -1,0 +1,1 @@
+Alle Dateien und Ordner dieser ZIP entpacken und in ein GitHub-Repository hochladen. In Netlify mit diesem Repository verbinden, TEACHER_CODE setzen und deployen. Die Build-Einstellungen werden aus netlify.toml übernommen. Siehe README.md.

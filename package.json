@@ -1,0 +1,15 @@
+{
+  "name": "code-im-sonnenbad-funktionen-reflexion",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.1"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
